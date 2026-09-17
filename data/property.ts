@@ -99,6 +99,8 @@ export const reviews = [
   { author: "Mohd", tenure: "5 years on Airbnb", rating: 4, timeAgo: "May 2026", text: "Great place. Exactly as described in the listing." },
 ];
 
+export type Review = (typeof reviews)[number];
+
 export const nearby = [
   { title: "Beautiful Studio with a view to die for", price: 23600, rating: 4.91, src: "https://picsum.photos/seed/goa-nearby-1/800/600" },
   { title: "NAQAB - 1bhk with private pool", price: 42218, rating: 4.95, src: "https://picsum.photos/seed/goa-nearby-2/800/600" },
